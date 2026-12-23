@@ -44,7 +44,7 @@ Install pinned CPU PyTorch **before** `requirements.txt`.
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-pip install torch==2.8.0+cpu --index-url [https://download.pytorch.org/whl/cpu](https://download.pytorch.org/whl/cpu)
+pip install torch==2.8.0+cpu --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 python verify_setup.py
 ```
@@ -55,7 +55,7 @@ python verify_setup.py
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-pip install torch==2.8.0+cpu --index-url [https://download.pytorch.org/whl/cpu](https://download.pytorch.org/whl/cpu)
+pip install torch==2.8.0+cpu --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 python verify_setup.py
 ```

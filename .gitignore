@@ -1,0 +1,18 @@
+# Secrets (Gmail App Password later)
+.env
+
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# SQLite WAL temp files
+*.db-wal
+*.db-shm
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.sf/
