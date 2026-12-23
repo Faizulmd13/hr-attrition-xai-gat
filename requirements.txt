@@ -1,0 +1,22 @@
+# Install pinned CPU PyTorch BEFORE running: pip install -r requirements.txt
+#   pip install torch==2.8.0+cpu --index-url https://download.pytorch.org/whl/cpu
+
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+xgboost
+catboost
+lightgbm
+optuna
+torch-geometric==2.8.1
+networkx
+vaderSentiment
+shap
+lime
+dice-ml
+plotly
+matplotlib
+streamlit
+apscheduler
+python-dotenv
